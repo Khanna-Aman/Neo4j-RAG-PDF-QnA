@@ -6,7 +6,7 @@
   "description": "Neo4j Knowledge-Graph RAG backend with entity-relation extraction, parameterized Cypher traversal, and hybrid RRF retrieval",
   "main": "server.js",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "start": "node server.js",

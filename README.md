@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Khanna-Aman/Neo4j-RAG-PDF-QnA/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanna-Aman/Neo4j-RAG-PDF-QnA/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-a84b0f.svg)](./LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-20%20%7C%2022-1c6b5b.svg)](./backend/package.json)
+[![Node.js](https://img.shields.io/badge/Node.js-22%20%7C%2024-1c6b5b.svg)](./backend/package.json)
 
 Multi-hop PDF question answering over a typed Neo4j knowledge graph (`Document -> Chunk -> Entity -> Entity`), combining parameterized Cypher traversal with dense vector similarity and Okapi BM25 via Reciprocal Rank Fusion (RRF).
 
